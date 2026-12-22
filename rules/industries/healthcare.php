@@ -1,0 +1,36 @@
+<?php
+namespace PitchGuard;
+defined('ABSPATH') || exit;
+
+return [
+    32 => ['category' => "Care", 'lang' => "en", 'phrase' => "Day programmes", 'weight' => -1, 'enabled' => true],
+    33 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Dagbesteding", 'weight' => -1, 'enabled' => true],
+    34 => ['category' => "Care", 'lang' => "en", 'phrase' => "Individual support", 'weight' => -1, 'enabled' => true],
+    35 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Begeleiding", 'weight' => -1, 'enabled' => true],
+    36 => ['category' => "Care", 'lang' => "en", 'phrase' => "My child", 'weight' => -1, 'enabled' => true],
+    37 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Mijn kind", 'weight' => -1, 'enabled' => true],
+    38 => ['category' => "Care", 'lang' => "en", 'phrase' => "Care inquiry", 'weight' => -1, 'enabled' => true],
+    39 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Zorgvraag", 'weight' => -1, 'enabled' => true],
+    40 => ['category' => "Care", 'lang' => "en", 'phrase' => "Registration", 'weight' => -1, 'enabled' => true],
+    41 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Aanmelden", 'weight' => -1, 'enabled' => true],
+    42 => ['category' => "Care", 'lang' => "en", 'phrase' => "Intake appointment", 'weight' => -1, 'enabled' => true],
+    43 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Intakegesprek", 'weight' => -1, 'enabled' => true],
+    44 => ['category' => "Care", 'lang' => "en", 'phrase' => "Waiting list", 'weight' => -1, 'enabled' => true],
+    45 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Wachtlijst", 'weight' => -1, 'enabled' => true],
+    46 => ['category' => "Care", 'lang' => "en", 'phrase' => "Care referral", 'weight' => -1, 'enabled' => true],
+    47 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Verwijzing", 'weight' => -1, 'enabled' => true],
+    48 => ['category' => "Care", 'lang' => "en", 'phrase' => "Developmental delay", 'weight' => -1, 'enabled' => true],
+    49 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Ontwikkelingsachterstand", 'weight' => -1, 'enabled' => true],
+    50 => ['category' => "Care", 'lang' => "en", 'phrase' => "Care assessment", 'weight' => -1, 'enabled' => true],
+    51 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Zorgindicatie", 'weight' => -1, 'enabled' => true],
+    52 => ['category' => "Care", 'lang' => "en", 'phrase' => "Youth care", 'weight' => -1, 'enabled' => true],
+    53 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Jeugdwet", 'weight' => -1, 'enabled' => true],
+    54 => ['category' => "Care", 'lang' => "en", 'phrase' => "Personal care budget", 'weight' => -1, 'enabled' => true],
+    55 => ['category' => "Care", 'lang' => "nl", 'phrase' => "PGB", 'weight' => -1, 'enabled' => true],
+    56 => ['category' => "Care", 'lang' => "en", 'phrase' => "Facility visit", 'weight' => -1, 'enabled' => true],
+    57 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Rondleiding", 'weight' => -1, 'enabled' => true],
+    58 => ['category' => "Care", 'lang' => "en", 'phrase' => "Internship", 'weight' => -1, 'enabled' => true],
+    59 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Stageplaats", 'weight' => -1, 'enabled' => true],
+    60 => ['category' => "Care", 'lang' => "en", 'phrase' => "Complaint", 'weight' => -1, 'enabled' => true],
+    61 => ['category' => "Care", 'lang' => "nl", 'phrase' => "Klacht", 'weight' => -1, 'enabled' => true],
+];
